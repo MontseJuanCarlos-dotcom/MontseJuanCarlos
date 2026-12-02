@@ -1000,17 +1000,15 @@ footer p{margin:5px}
     z-index:6 !important;
   }
 }
-/* =========================================
-   TIPOGRAFÍA ELEGANTE · CÓMO LLEGAR
-   ========================================= */
-
+/* TIPOGRAFÍA: títulos de la sección Cómo llegar */
 #llegar .section-heading h2,
-#llegar .two-col h2 {
-  font-family: "Cormorant Garamond", serif !important;
+#llegar .two-col h2,
+#llegar h2 {
+  font-family: "Cormorant Garamond", Georgia, serif !important;
   font-weight: 500 !important;
   font-style: normal !important;
-  letter-spacing: -0.025em !important;
-  line-height: 1.08 !important;
+  letter-spacing: -0.02em !important;
+  line-height: 1.1 !important;
   color: #263d32 !important;
 }
 
@@ -1020,5 +1018,4 @@ footer p{margin:5px}
 
 #llegar .two-col h2 {
   font-size: clamp(36px, 4vw, 46px) !important;
-  margin-bottom: 16px !important;
 }
